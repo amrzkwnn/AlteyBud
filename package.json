@@ -1,0 +1,9 @@
+﻿{
+  "name": "mirror-web",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Mirror — Web (HTML5/WASM) deployment, OpenAI serverless proxy, and Windows/Android builds for Vercel.",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
