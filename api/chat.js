@@ -1,4 +1,4 @@
-﻿// Vercel Serverless Function: /api/chat
+// Vercel Serverless Function: /api/chat
 // Proxies Mirror's Godot Web build requests to OpenAI Chat Completions
 // while keeping API keys strictly server-side in Vercel Environment Variables.
 // Zero user content or API keys are ever logged.

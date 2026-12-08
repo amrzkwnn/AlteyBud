@@ -1,4 +1,4 @@
-﻿# Mirror — Web Deployment & Builds (Vercel)
+# Mirror — Web Deployment & Builds (Vercel)
 
 Ready-to-deploy Vercel repository for **Mirror** (Godot 4.7.2 HTML5/WebGL2 build + server-side OpenAI `/api/chat` proxy + downloadable Windows and Android builds).
 
